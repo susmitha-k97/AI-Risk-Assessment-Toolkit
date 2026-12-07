@@ -1,0 +1,22 @@
+control_id,category,baseline_score,modified_score,score_increase
+GOV-01,Governance,0.0,4.8,4.8
+GOV-02,Governance,0.0,4.8,4.8
+MAP-01,Context,0.0,4.8,4.8
+MAP-02,Context,0.0,4.8,4.8
+DATA-01,Data Privacy,0.0,4.8,4.8
+DATA-02,Data Privacy,0.0,4.8,4.8
+DATA-03,Data Privacy,0.0,4.8,4.8
+AUTH-01,Access Control,0.0,4.8,4.8
+AUTH-02,Access Control,0.0,4.8,4.8
+AUTH-03,Access Control,0.0,4.8,4.8
+INP-01,Input & Prompt Safety,0.0,4.8,4.8
+INP-02,Input & Prompt Safety,0.0,4.8,4.8
+INP-03,Input & Prompt Safety,0.0,4.8,4.8
+OUT-01,Output Safety,0.0,4.8,4.8
+OUT-02,Output Safety,0.0,4.8,4.8
+TOOL-01,Tool Security,0.0,4.8,4.8
+TOOL-02,Tool Security,0.0,4.8,4.8
+MON-01,Monitoring,0.0,4.8,4.8
+MON-02,Monitoring,0.0,4.8,4.8
+TEST-01,Testing & Resilience,0.0,4.8,4.8
+TEST-02,Testing & Resilience,0.0,4.8,4.8

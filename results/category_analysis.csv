@@ -1,0 +1,46 @@
+profile,category,risk_score,controls_assessed
+strong_controls,Access Control,0.0,3
+strong_controls,Context,0.0,2
+strong_controls,Data Privacy,0.0,3
+strong_controls,Governance,0.0,2
+strong_controls,Input & Prompt Safety,0.0,3
+strong_controls,Monitoring,0.0,2
+strong_controls,Output Safety,0.0,2
+strong_controls,Testing & Resilience,0.0,2
+strong_controls,Tool Security,0.0,2
+mixed_controls,Testing & Resilience,75.0,2
+mixed_controls,Output Safety,75.0,2
+mixed_controls,Access Control,50.0,3
+mixed_controls,Context,50.0,2
+mixed_controls,Data Privacy,50.0,3
+mixed_controls,Monitoring,50.0,2
+mixed_controls,Input & Prompt Safety,50.0,3
+mixed_controls,Governance,25.0,2
+mixed_controls,Tool Security,25.0,2
+weak_controls,Access Control,100.0,3
+weak_controls,Context,100.0,2
+weak_controls,Data Privacy,100.0,3
+weak_controls,Governance,100.0,2
+weak_controls,Input & Prompt Safety,100.0,3
+weak_controls,Monitoring,100.0,2
+weak_controls,Output Safety,100.0,2
+weak_controls,Testing & Resilience,100.0,2
+weak_controls,Tool Security,100.0,2
+partial_controls,Access Control,50.0,3
+partial_controls,Context,50.0,2
+partial_controls,Data Privacy,50.0,3
+partial_controls,Governance,50.0,2
+partial_controls,Input & Prompt Safety,50.0,3
+partial_controls,Monitoring,50.0,2
+partial_controls,Output Safety,50.0,2
+partial_controls,Testing & Resilience,50.0,2
+partial_controls,Tool Security,50.0,2
+mixed_with_na,Testing & Resilience,100.0,1
+mixed_with_na,Access Control,75.0,2
+mixed_with_na,Context,50.0,2
+mixed_with_na,Input & Prompt Safety,50.0,3
+mixed_with_na,Data Privacy,50.0,2
+mixed_with_na,Output Safety,50.0,1
+mixed_with_na,Monitoring,50.0,2
+mixed_with_na,Governance,25.0,2
+mixed_with_na,Tool Security,25.0,2

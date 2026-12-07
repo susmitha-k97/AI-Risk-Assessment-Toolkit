@@ -1,0 +1,6 @@
+profile,risk_score,risk_level,applicable_controls,not_applicable_controls,risk_points,maximum_risk_points
+strong_controls,0.0,Low,21,0,0,42
+mixed_controls,50.0,Medium,21,0,21,42
+weak_controls,100.0,High,21,0,42,42
+partial_controls,50.0,Medium,21,0,21,42
+mixed_with_na,50.0,Medium,17,4,17,34
